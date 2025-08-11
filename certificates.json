@@ -80,7 +80,7 @@
     "id": 2,
     "title": "JavaScript Roadmap",
     "instructions": "Complete at least 70% of the roadmap and a minimum of 5 challenges to earn this certificate",
-    "challenge_ids": [41, 40, 39, 38, 37, 36, 35],
+    "challenge_ids": [41, 40, 39, 38, 37, 36, 35, 74],
     "minimal_completion": 5,
     "challenges_link": "/challenges-dashboard?path=%2C2",
     "path_id": 2
